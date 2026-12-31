@@ -2,7 +2,7 @@
 
 FPS 에임 습관을 진단하고, 고칠 점과 나에게 맞는 감도를 알려 주는 Windows 앱입니다. 이곳은 다운로드용 페이지이며, 소스 코드는 공개하지 않습니다.
 
-https://github.com/user-attachments/assets/7a775389-b5d0-41a4-87ae-2e40360afc22
+https://github.com/user-attachments/assets/2afc4d44-334e-4f13-89b7-e2c84e005d55
 
 **[최신 버전 다운로드](https://github.com/yjk7509-cyber/sens-finder-releases/releases/latest)**
 
